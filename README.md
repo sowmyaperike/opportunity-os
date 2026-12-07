@@ -16,6 +16,8 @@ A responsive React + TypeScript MVP for discovering, saving and tracking interns
 - Responsive desktop and mobile layouts
 - Optional Supabase starter schema
 
+##DEMO LINK: https://drive.google.com/file/d/1iCsZzekcR6swOsc752IZDK8rUXLRqX62/view?usp=sharing
+
 ## Important data note
 
 The included opportunity records are **demo records**, not live opportunities. Their dates, eligibility and organizations are illustrative. Replace them with opportunities collected from official sources and verify each listing before publishing. Do not scrape sites in ways that violate their terms.
